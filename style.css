@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background: #F5FFF8;
+}
+
+.introducao {
+    margin-top: 40px;
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    border: solid 2px #baddad;
+    height: 200px;
+}
+
+.introducao img {
+    padding: 20px;
+    width: 30%;
+    min-width: 150px;
+}
+
+.placar {
+    background-color: #baddad;
+    width: 200px;
+    height: 150px;
+    margin-right: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.score {
+    background-color: #89B89B;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.pontuacao {
+    font-size: 50px;
+    font-weight: bold;
+    color: #5E7A67;
+}
+
+.jogo {
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    justify-content: center;
+    display: flex;
+    margin-top: 150px;
+    width: 100%;
+    max-width: 600px;
+    height: 30%;
+}
+
+.hexagono {
+    width: 70%;
+    opacity: 2.5;
+}
+
+.opcao {
+    padding: 20px;
+    background-color: #baddad;
+    border-radius: 50%;
+    border: 35px solid;
+    width: 250px;
+    height: 250px;
+    animation: opacidade 2s linear;
+    animation: rotatez 1s linear;
+}
+
+.opcao:hover {
+    animation: luzDeFundo 2s ease infinite;
+    cursor: pointer;
+}
+
+.test,
+.test1 {
+    border-radius: 50%;
+}
+
+.conteiner-papel {
+    position: absolute;
+    top: -130px;
+    left: -60px;
+}
+
+.conteiner-tesoura {
+    position: absolute;
+    top: -130px;
+    right: -60px;
+}
+
+.conteiner-pedra {
+    position: absolute;
+    bottom: -70px;
+}
+
+.conteiner-lagarto {
+    position: absolute;
+    bottom: -70px;
+    left: -140px;
+}
+
+.conteiner-spock {
+    position: absolute;
+    bottom: -70px;
+    right: -140px;
+}
+
+.opcao img {
+    width: 100%;
+    transition: 0.5s;
+}
+
+.opcao img:hover {
+    transform: rotateY(360deg);
+}
+
+.papel {
+    border-color: #9C4A4A;
+    box-shadow: 0px 7px 0px #b96e6e,
+    inset 10px 7px #d6d6d6;
+}
+
+.tesoura {
+    border-color: #5E7A67;
+    box-shadow: 0px 7px 0px #89B89B,
+    inset 10px 7px #d6d6d6;
+}
+
+.pedra {
+    border-color: #4A90A4;
+    box-shadow: 0px 7px 0px #5e9cad,
+    inset 10px 7px #d6d6d6;
+}
+
+.lagarto {
+    border-color: #D96DB4;
+    box-shadow: 0px 7px 0px #f19ad1,
+    inset 10px 7px #d6d6d6;
+}
+
+.spock {
+    border-color: #8B6BD9;
+    box-shadow: 0px 7px 0px #b49af1,
+    inset 10px 7px #d6d6d6;
+}
+
+.regras {
+    width: 500px;
+    height: 500px;
+    background-color: #baddad;
+    margin-left: auto;
+    margin-right: auto;
+    position: absolute;
+    left: calc(50% - 235px);
+    top: 200px;
+    border-radius: 10px;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    box-shadow: 0 0 0 3000px rgba(0, 0, 0, 0.6);
+    z-index: 2;
+}
+
+.regras-titulo {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding-bottom: 40px;
+}
+
+.regras-titulo button {
+    border: none;
+    background-color: transparent;
+}
+
+.regras-button {
+    position: fixed;
+    bottom: 1%;
+    left: 50%;
+    transform: translate(-50%);
+    height: 50px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 2px solid #89B89B;
+    font-size: 15px;
+    color: #89B89B;
+    transition: linear 0.5s;
+}
+
+.regras-button:hover {
+    background-color: #5E7A67;
+    border: white;
+    color: white;
+}
+
+.gameplay {
+    display: none;
+    width: 100%;
+    max-width: 600px;
+    justify-content: space-evenly;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    z-index: -1;
+}
+
+.display {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+}
+
+.display h2 {
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-size: 20px;
+    color: #89B89B;
+    width: 200px;
+    height: 30px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.playAgain {
+    width: 250px;
+    height: 50px;
+    border-radius: 10px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 15px;
+    border: none;
+}
+
+.result {
+    font-size: 45px;
+    font-family: sans-serif;
+    color: #5E7A67;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.fim {
+    margin: 20px;
+    display: none;
+    animation: opacidade 2s linear;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+@keyframes opacidade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes rotatez {
+    from {
+        transform: rotateZ(0deg);
+    }
+    to {
+        transform: rotateZ(360deg);
+    }
+}
+
+@keyframes luzDeFundo {
+
+    0% {
+        box-shadow: 0px 0px 0px 0px;
+    }
+    50% {
+        box-shadow: 0px 0px 700px 10px rgb(186, 221, 173);
+    }
+    100% {
+        box-shadow: 0px 0px 0px 0px;
+    }
+}
